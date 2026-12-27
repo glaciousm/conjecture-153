@@ -1,0 +1,5 @@
+GCA_008632985.1 Psammoneis japonica: TA<0.15 in 35.79% of 44828 windows | CG O/E scar mean 0.366 median 0.316, rest 0.887 | scar windows with CG<0.5: 68.7%, with CG>=0.8: 5.2%
+   CG O/E hist inside scar: 0.0:14.1% 0.1:20.3% 0.2:13.8% 0.3:11.1% 0.4:9.5% 0.5:9.6% 0.6:9.6% 0.7:6.9% 0.8:4.0% 0.9:1.0% 1.0:0.1% 1.1:0.0% 1.2:0.0% 1.3:0.0%
+GCA_014885115.2 Asterionellopsis glacialis: TA<0.15 in 0.06% of 29351 windows
+GCF_000150955.2 Phaeodactylum tricornutum CCAP 1055/1: TA<0.15 in 0.00% of 13422 windows
+GCF_000149405.2 Thalassiosira pseudonana CCMP1335: TA<0.15 in 0.00% of 16076 windows

@@ -4,17 +4,21 @@
 
 - **M1 (2026-12-27).** Replicated the TA scar of *P. japonica* from the public assembly. Measured the CG
   depletion, its coupling to the TA scar, and its absence or independence in three other diatoms.
-- **M2 (2026-12-27).** Flanking-context fingerprints. The CG loss in the scar matches CG-only decay in
-  *A. glacialis* and *P. tricornutum* and differs from the TA fingerprint.
+- **M2 (2026-12-27).** Flanking-context fingerprints on surviving sites. Its conclusion (CG loss in the scar
+  matches CG-only decay elsewhere) was withdrawn in M4.
+- **M3 (2026-12-27).** Scar under the catalog's definition (TA obs/exp below 0.15): 35.8% against the
+  catalog's 36%.
+- **M4 (2026-12-27).** Substitutions between scarred and unscarred copies of the same repeats. Replicates the
+  catalog's 86% / 3% as 82% / 2.7%. New: a TA site is hit on one strand only (both: 0.48% against 17%
+  expected), and the base after the A changes the rate twofold. The M2 fingerprint match did not survive
+  this method and is withdrawn.
 
 ## Next
 
-- **M3. Match the catalog's scar definition** so the scarred fraction is 36%, and repeat M1 and M2 on it.
-- **M4. Remove the repeat-composition confound.** Cluster repeat copies, build family consensus sequences,
-  and count TA→TG/CA and CG→TG/CA changes per copy against the consensus. This gives substitution rates by
-  context instead of survivor profiles.
-- **M5. More genomes.** Add the scarred *Asterionellopsis* sp. RCC1712 (GCA_977969985.1) and a wider set of
-  repeat-rich diatoms as controls.
+- **M5. More genomes.** Add the scarred *Asterionellopsis* sp. RCC1712 (GCA_977969985.1) and test whether its
+  scar shows the same one-hit rule and the same preference for a pyrimidine after the A.
 - **M6. Read-level check.** Use the public *P. japonica* DNA reads (SRR7411522) to compare recent second
   alleles at CG and TA sites by context.
-- **M7. Share.** Public repository and a short note to the catalog's authors.
+- **M7. Family consensus.** Replace the pairwise proxy ancestor with a consensus per repeat family, so that
+  scarred DNA without an unscarred copy can be included.
+- **M8. Share.** A short note to the catalog's authors.

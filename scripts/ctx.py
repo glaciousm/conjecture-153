@@ -80,4 +80,5 @@ def main():
     np.savez_compressed(sys.argv[1], **res)
 
 
-main()
+if __name__ == "__main__":
+    main()
