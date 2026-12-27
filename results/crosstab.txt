@@ -1,0 +1,16 @@
+GCA_008632985.1 corr(TA,CG)=0.820
+ P(CG<0.5 | TA<0.3)=0.592  P(CG<0.5 | TA>=0.4)=0.002  P(TA<0.3 | CG<0.5)=0.978  P(CG<0.5)=0.283
+  TA 0.0-0.1 n= 13023  mean CG 0.315  median CG 0.252  CA/TG 1.76
+  TA 0.1-0.2 n=  4959  mean CG 0.603  median CG 0.627  CA/TG 1.57
+  TA 0.2-0.3 n=  2959  mean CG 0.642  median CG 0.636  CA/TG 1.50
+  TA 0.3-0.4 n=  2651  mean CG 0.744  median CG 0.742  CA/TG 1.40
+  TA 0.4-0.5 n=  4682  mean CG 0.919  median CG 0.943  CA/TG 1.24
+  TA 0.5-0.6 n=  9372  mean CG 0.975  median CG 0.977  CA/TG 1.18
+  TA 0.6-0.8 n=  6889  mean CG 0.975  median CG 0.972  CA/TG 1.15
+  CG-low (<0.5) windows: mean TA 0.077 ; CG-normal (>=0.8): mean TA 0.528
+GCA_014885115.2 corr(TA,CG)=-0.008
+ P(CG<0.5 | TA<0.3)=0.203  P(CG<0.5 | TA>=0.4)=0.232  P(TA<0.3 | CG<0.5)=0.002  P(CG<0.5)=0.232
+  TA 0.4-0.5 n=   366  mean CG 0.651  median CG 0.724  CA/TG 1.27
+  TA 0.5-0.6 n=  3360  mean CG 0.655  median CG 0.748  CA/TG 1.27
+  TA 0.6-0.8 n= 21088  mean CG 0.662  median CG 0.736  CA/TG 1.26
+  CG-low (<0.5) windows: mean TA 0.702 ; CG-normal (>=0.8): mean TA 0.700
