@@ -1,0 +1,146 @@
+
+===== ../rcc.pairs.npz: 569 copy pairs, 664965 aligned columns, mean divergence 0.072
+--- query window CG o/e < 0.5: 352187 dinucleotide sites
+   TA -> TG/CA             69.62%   (n=9985)
+   TG -> TA (reverse)       0.51%   (n=31637)
+   CG -> TG/CA             22.07%   (n=9233)
+   TG -> CG (reverse)       1.46%   (n=31637)
+   AA -> AG (control)       1.23%   (n=34314)
+   CC -> CT (control)       3.38%   (n=16093)
+   A->G where not in TA     2.70%
+   C->T where not in CG     3.04%
+   TA loss by flank: AtaC:88%  GtaC:81%  CtaC:81%  AtaT:79%  AtaG:78%  GtaA:78%  AtaA:70%  CtaG:59%  CtaA:53%  TtaA:52%
+   CG loss by flank: TcgA:27%  CcgA:26%  AcgA:25%  AcgT:23%  CcgG:23%  GcgA:22%  AcgG:21%  CcgC:17%  AcgC:16%  GcgC:14%
+--- query window CG o/e >= 0.5: 304575 dinucleotide sites
+   TA -> TG/CA             73.76%   (n=9978)
+   TG -> TA (reverse)       0.56%   (n=25169)
+   CG -> TG/CA             16.65%   (n=11817)
+   TG -> CG (reverse)       1.78%   (n=25169)
+   AA -> AG (control)       1.15%   (n=30340)
+   CC -> CT (control)       3.12%   (n=13479)
+   A->G where not in TA     2.84%
+   C->T where not in CG     3.32%
+   TA loss by flank: AtaC:91%  AtaT:88%  GtaC:87%  CtaC:84%  AtaG:83%  GtaA:79%  AtaA:74%  CtaG:60%  CtaA:55%  TtaA:46%
+   CG loss by flank: TcgA:23%  CcgG:20%  GcgA:19%  AcgA:18%  CcgA:17%  CcgC:16%  AcgT:15%  AcgG:13%  AcgC:11%  GcgC:11%
+--- all: 656762 dinucleotide sites
+   TA -> TG/CA             71.69%   (n=19963)
+   TG -> TA (reverse)       0.53%   (n=56806)
+   CG -> TG/CA             19.03%   (n=21050)
+   TG -> CG (reverse)       1.60%   (n=56806)
+   AA -> AG (control)       1.20%   (n=64654)
+   CC -> CT (control)       3.26%   (n=29573)
+   A->G where not in TA     2.77%
+   C->T where not in CG     3.16%
+   TA loss by flank: AtaC:90%  GtaC:85%  AtaT:84%  CtaC:82%  AtaG:80%  GtaA:79%  AtaA:72%  CtaG:59%  CtaA:54%  TtaA:49%
+   CG loss by flank: TcgA:25%  CcgA:21%  CcgG:21%  AcgA:21%  GcgA:20%  AcgT:18%  AcgG:17%  CcgC:17%  AcgC:13%  GcgC:12%
+--- per pair (n=410): corr(TA-loss, CG-loss) +0.58; corr(TA-loss, control) +0.33; corr(CG-loss, control) +0.40
+     TA-loss 0.0-0.2: pairs    27  median CG-loss 0.00  CG-loss<0.1 in 93%  >0.5 in 0%  control 0.000
+     TA-loss 0.2-0.5: pairs    57  median CG-loss 0.10  CG-loss<0.1 in 49%  >0.5 in 0%  control 0.008
+     TA-loss 0.5-0.8: pairs   165  median CG-loss 0.19  CG-loss<0.1 in 20%  >0.5 in 0%  control 0.011
+     TA-loss 0.8-1.0: pairs   161  median CG-loss 0.23  CG-loss<0.1 in 9%  >0.5 in 2%  control 0.012
+
+===== ../pj.pairs.npz: 1075 copy pairs, 1569020 aligned columns, mean divergence 0.084
+--- query window CG o/e < 0.5: 235389 dinucleotide sites
+   TA -> TG/CA             81.11%   (n=6785)
+   TG -> TA (reverse)       0.51%   (n=20225)
+   CG -> TG/CA             42.63%   (n=9840)
+   TG -> CG (reverse)       3.40%   (n=20225)
+   AA -> AG (control)       2.95%   (n=17384)
+   CC -> CT (control)       5.29%   (n=12938)
+   A->G where not in TA     5.18%
+   C->T where not in CG     4.09%
+   TA loss by flank: AtaT:97%  AtaC:94%  GtaC:91%  AtaG:89%  AtaA:86%  CtaC:80%  GtaA:80%  CtaG:71%  CtaA:62%  TtaA:55%
+   CG loss by flank: GcgA:47%  TcgA:45%  GcgC:45%  AcgT:45%  AcgA:44%  AcgC:44%  CcgA:41%  AcgG:41%  CcgC:39%  CcgG:31%
+--- query window CG o/e >= 0.5: 1318386 dinucleotide sites
+   TA -> TG/CA             81.99%   (n=43056)
+   TG -> TA (reverse)       0.40%   (n=104090)
+   CG -> TG/CA             22.75%   (n=70669)
+   TG -> CG (reverse)       4.37%   (n=104090)
+   AA -> AG (control)       2.63%   (n=94122)
+   CC -> CT (control)       3.90%   (n=72712)
+   A->G where not in TA     4.80%
+   C->T where not in CG     3.27%
+   TA loss by flank: AtaT:97%  AtaC:94%  AtaG:90%  GtaC:89%  AtaA:86%  CtaC:81%  GtaA:78%  CtaG:69%  CtaA:64%  TtaA:52%
+   CG loss by flank: GcgC:26%  AcgC:25%  TcgA:25%  GcgA:23%  AcgA:23%  CcgA:23%  AcgT:22%  AcgG:22%  CcgC:20%  CcgG:19%
+--- all: 1553775 dinucleotide sites
+   TA -> TG/CA             81.87%   (n=49841)
+   TG -> TA (reverse)       0.42%   (n=124315)
+   CG -> TG/CA             25.18%   (n=80509)
+   TG -> CG (reverse)       4.21%   (n=124315)
+   AA -> AG (control)       2.68%   (n=111506)
+   CC -> CT (control)       4.11%   (n=85651)
+   A->G where not in TA     4.85%
+   C->T where not in CG     3.40%
+   TA loss by flank: AtaT:97%  AtaC:94%  AtaG:90%  GtaC:89%  AtaA:86%  CtaC:81%  GtaA:78%  CtaG:69%  CtaA:64%  TtaA:52%
+   CG loss by flank: GcgC:28%  AcgC:28%  TcgA:27%  GcgA:26%  AcgA:25%  CcgA:25%  AcgT:25%  AcgG:24%  CcgC:22%  CcgG:20%
+--- per pair (n=956): corr(TA-loss, CG-loss) +0.26; corr(TA-loss, control) +0.23; corr(CG-loss, control) +0.49
+     TA-loss 0.5-0.8: pairs   344  median CG-loss 0.20  CG-loss<0.1 in 26%  >0.5 in 2%  control 0.017
+     TA-loss 0.8-1.0: pairs   604  median CG-loss 0.28  CG-loss<0.1 in 12%  >0.5 in 7%  control 0.025
+
+===== flank-profile correlations (pearson; 10 contexts)
+  cc TA [indow CG o/e < 0.5]  x  cc CG [indow CG o/e < 0.5]  -0.80
+  cc TA [indow CG o/e < 0.5]  x  cc TA [ndow CG o/e >= 0.5]  +0.98
+  cc TA [indow CG o/e < 0.5]  x  cc CG [ndow CG o/e >= 0.5]  -0.78
+  cc TA [indow CG o/e < 0.5]  x  cc TA [               all]  +0.99
+  cc TA [indow CG o/e < 0.5]  x  cc CG [               all]  -0.84
+  cc TA [indow CG o/e < 0.5]  x  pj TA [indow CG o/e < 0.5]  +0.90
+  cc TA [indow CG o/e < 0.5]  x  pj CG [indow CG o/e < 0.5]  +0.29
+  cc TA [indow CG o/e < 0.5]  x  pj TA [ndow CG o/e >= 0.5]  +0.89
+  cc TA [indow CG o/e < 0.5]  x  pj CG [ndow CG o/e >= 0.5]  +0.20
+  cc TA [indow CG o/e < 0.5]  x  pj TA [               all]  +0.90
+  cc TA [indow CG o/e < 0.5]  x  pj CG [               all]  +0.25
+  cc CG [indow CG o/e < 0.5]  x  cc TA [ndow CG o/e >= 0.5]  -0.78
+  cc CG [indow CG o/e < 0.5]  x  cc CG [ndow CG o/e >= 0.5]  +0.81
+  cc CG [indow CG o/e < 0.5]  x  cc TA [               all]  -0.79
+  cc CG [indow CG o/e < 0.5]  x  cc CG [               all]  +0.94
+  cc CG [indow CG o/e < 0.5]  x  pj TA [indow CG o/e < 0.5]  -0.63
+  cc CG [indow CG o/e < 0.5]  x  pj CG [indow CG o/e < 0.5]  -0.00
+  cc CG [indow CG o/e < 0.5]  x  pj TA [ndow CG o/e >= 0.5]  -0.63
+  cc CG [indow CG o/e < 0.5]  x  pj CG [ndow CG o/e >= 0.5]  -0.23
+  cc CG [indow CG o/e < 0.5]  x  pj TA [               all]  -0.63
+  cc CG [indow CG o/e < 0.5]  x  pj CG [               all]  -0.23
+  cc TA [ndow CG o/e >= 0.5]  x  cc CG [ndow CG o/e >= 0.5]  -0.83
+  cc TA [ndow CG o/e >= 0.5]  x  cc TA [               all]  +1.00
+  cc TA [ndow CG o/e >= 0.5]  x  cc CG [               all]  -0.86
+  cc TA [ndow CG o/e >= 0.5]  x  pj TA [indow CG o/e < 0.5]  +0.95
+  cc TA [ndow CG o/e >= 0.5]  x  pj CG [indow CG o/e < 0.5]  +0.23
+  cc TA [ndow CG o/e >= 0.5]  x  pj TA [ndow CG o/e >= 0.5]  +0.95
+  cc TA [ndow CG o/e >= 0.5]  x  pj CG [ndow CG o/e >= 0.5]  +0.13
+  cc TA [ndow CG o/e >= 0.5]  x  pj TA [               all]  +0.95
+  cc TA [ndow CG o/e >= 0.5]  x  pj CG [               all]  +0.19
+  cc CG [ndow CG o/e >= 0.5]  x  cc TA [               all]  -0.81
+  cc CG [ndow CG o/e >= 0.5]  x  cc CG [               all]  +0.95
+  cc CG [ndow CG o/e >= 0.5]  x  pj TA [indow CG o/e < 0.5]  -0.81
+  cc CG [ndow CG o/e >= 0.5]  x  pj CG [indow CG o/e < 0.5]  -0.12
+  cc CG [ndow CG o/e >= 0.5]  x  pj TA [ndow CG o/e >= 0.5]  -0.84
+  cc CG [ndow CG o/e >= 0.5]  x  pj CG [ndow CG o/e >= 0.5]  -0.31
+  cc CG [ndow CG o/e >= 0.5]  x  pj TA [               all]  -0.83
+  cc CG [ndow CG o/e >= 0.5]  x  pj CG [               all]  -0.33
+  cc TA [               all]  x  cc CG [               all]  -0.86
+  cc TA [               all]  x  pj TA [indow CG o/e < 0.5]  +0.93
+  cc TA [               all]  x  pj CG [indow CG o/e < 0.5]  +0.26
+  cc TA [               all]  x  pj TA [ndow CG o/e >= 0.5]  +0.93
+  cc TA [               all]  x  pj CG [ndow CG o/e >= 0.5]  +0.18
+  cc TA [               all]  x  pj TA [               all]  +0.93
+  cc TA [               all]  x  pj CG [               all]  +0.23
+  cc CG [               all]  x  pj TA [indow CG o/e < 0.5]  -0.78
+  cc CG [               all]  x  pj CG [indow CG o/e < 0.5]  -0.08
+  cc CG [               all]  x  pj TA [ndow CG o/e >= 0.5]  -0.79
+  cc CG [               all]  x  pj CG [ndow CG o/e >= 0.5]  -0.29
+  cc CG [               all]  x  pj TA [               all]  -0.79
+  cc CG [               all]  x  pj CG [               all]  -0.30
+  pj TA [indow CG o/e < 0.5]  x  pj CG [indow CG o/e < 0.5]  +0.21
+  pj TA [indow CG o/e < 0.5]  x  pj TA [ndow CG o/e >= 0.5]  +0.99
+  pj TA [indow CG o/e < 0.5]  x  pj CG [ndow CG o/e >= 0.5]  +0.14
+  pj TA [indow CG o/e < 0.5]  x  pj TA [               all]  +1.00
+  pj TA [indow CG o/e < 0.5]  x  pj CG [               all]  +0.18
+  pj CG [indow CG o/e < 0.5]  x  pj TA [ndow CG o/e >= 0.5]  +0.19
+  pj CG [indow CG o/e < 0.5]  x  pj CG [ndow CG o/e >= 0.5]  +0.77
+  pj CG [indow CG o/e < 0.5]  x  pj TA [               all]  +0.19
+  pj CG [indow CG o/e < 0.5]  x  pj CG [               all]  +0.84
+  pj TA [ndow CG o/e >= 0.5]  x  pj CG [ndow CG o/e >= 0.5]  +0.12
+  pj TA [ndow CG o/e >= 0.5]  x  pj TA [               all]  +1.00
+  pj TA [ndow CG o/e >= 0.5]  x  pj CG [               all]  +0.17
+  pj CG [ndow CG o/e >= 0.5]  x  pj TA [               all]  +0.12
+  pj CG [ndow CG o/e >= 0.5]  x  pj CG [               all]  +0.99
+  pj TA [               all]  x  pj CG [               all]  +0.17

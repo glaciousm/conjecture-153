@@ -1,0 +1,2 @@
+GCA_977969985.1 Asterionellopsis sp. RCC1712: TA<0.15 in 14.39% of 39091 windows | CG O/E scar mean 0.284 median 0.249, rest 0.813 | scar windows with CG<0.5: 86.9%, with CG>=0.8: 0.5%
+   CG O/E hist inside scar: 0.0:13.0% 0.1:26.3% 0.2:20.3% 0.3:15.5% 0.4:11.8% 0.5:7.4% 0.6:3.8% 0.7:1.4% 0.8:0.3% 0.9:0.1% 1.0:0.1% 1.1:0.0% 1.2:0.0% 1.3:0.0%
